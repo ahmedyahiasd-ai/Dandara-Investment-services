@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dandara-investment-services.vercel.app/sitemap.xml
