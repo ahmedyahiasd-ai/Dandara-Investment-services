@@ -11,7 +11,7 @@
 >
 > لتغييرها: ابحث في كل الملفات عن `249965517312` و `ahmed.yahia.sd@gmail.com`
 > واستبدلها بالبيانات الرسمية، بما فيها `js/main.js` (السطر `WA_NUMBER`)
-> و `assets/og-image.png` (أعد توليدها) و `sitemap.xml` عند تغيير الدومين.
+> و `og-image.png` (أعد توليدها) و `sitemap.xml` عند تغيير الدومين.
 
 ## النطاق المتوقع / Expected domain
 
@@ -31,9 +31,9 @@ about.html          القصة والرؤية والأهداف الثمانية 
 contact.html        التواصل الكامل + نموذج طلب استشارة (يفتح واتساب، بدون خادم)
 css/style.css       كل التنسيقات (لا CSS داخل HTML)
 js/main.js          كل الجافاسكربت: ترجمة EN/AR، القائمة، النموذج (لا JS داخل HTML)
-assets/logo.png     الشعار (مقصوص من لقطة واتساب، خلفية بيضاء)
-assets/favicon.png  أيقونة المتصفح 512×512
-assets/og-image.png صورة المعاينة عند المشاركة 1200×630
+logo.png (في جذر المستودع)     الشعار
+favicon (1).png (في الجذر)  أيقونة المتصفح 512×512 — انتبه للاسم بمسافة و(1)
+og-image.png (في الجذر) صورة المعاينة عند المشاركة 1200×630
 sitemap.xml / robots.txt / vercel.json
 ```
 
@@ -68,5 +68,5 @@ sitemap.xml / robots.txt / vercel.json
    ثم اربط المستودع).
 2. اسم المشروع المقترح: `dandara-investment-services` ليطابق الدومين أعلاه.
 3. لا حاجة لأي Build Command — موقع ثابت (static).
-4. بعد النشر، تحقق أن `https://dandara-investment-services.vercel.app/assets/og-image.png`
+4. بعد النشر، تحقق أن `https://dandara-investment-services.vercel.app/og-image.png`
    يفتح (200)، وشارك الرابط في واتساب للتأكد من ظهور المعاينة.
